@@ -1,0 +1,62 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title Home - MyApp
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        include ./header.pug
+
+        main.container
+            // Hero
+            section.hero
+                .hero-inner
+                    h1 Welcome to MyApp
+                    p.lead We build thoughtful, reliable web experiences that help you connect with customers and grow your business.
+                    p
+                        a.btn.btn-primary(href="/contact") Get in touch
+
+            // Features
+            section.features
+                h2 Why choose us
+                .features-grid
+                    .feature
+                        h3 Fast & Reliable
+                        p Optimized performance and fast delivery so your users have a great experience every time.
+                    .feature
+                        h3 Clear Communication
+                        p We work transparently with you at every stage — timelines, milestones and feedback.
+                    .feature
+                        h3 Scalable Solutions
+                        p Architectures and code that grow with your needs, keeping maintenance low.
+
+            // Services
+            section.services
+                h2 Our Services
+                ul.services-list
+                    li
+                        strong Web Development: 
+                        | Full-stack apps, APIs, and responsive frontends.
+                    li
+                        strong Design & UX: 
+                        | User-centered design, accessible interfaces, and prototypes.
+                    li
+                        strong Consulting: 
+                        | Strategy, architecture reviews, and performance tuning.
+
+            // Testimonials
+            section.testimonials
+                h2 Testimonials
+                blockquote
+                    p "Working with MyApp transformed our online presence. Fast, professional, and on-budget."
+                    footer — Satisfied Customer
+
+            // Contact CTA
+            section.contact-cta
+                h2 Ready to start?
+                p Tell us about your project and we'll get back within one business day.
+                a.btn.btn-secondary(href="/contact") Contact us
+
+        footer.site-footer
+            p © #{new Date().getFullYear()} MyApp. All rights reserved.

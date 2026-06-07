@@ -1,0 +1,38 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Our Services - MyApp
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    include ./header.pug
+
+    main.container.services-page
+      header.page-header
+        h1 Our Services
+        p.lead We offer a range of services tailored to help your product succeed.
+
+      section.service-list
+        article.service-item
+          h2 Web Development
+          p We build responsive, accessible, and performant web applications using modern stacks. From prototyping to production, we handle the full lifecycle.
+          ul
+            li Frontend: React, Pug, accessible HTML/CSS
+            li Backend: Node.js, Express, REST & GraphQL APIs
+            li Deployment: CI/CD, Docker, cloud hosting
+
+        article.service-item
+          h2 Design & UX
+          p User-centered design, wireframes, and interactive prototypes to validate product direction before development.
+
+        article.service-item
+          h2 Consulting & Architecture
+          p System architecture reviews, performance tuning, and migration planning to make your product more reliable and maintainable.
+
+      section.pricing
+        h2 Simple Pricing
+        p We offer transparent pricing models: hourly consulting, fixed-price projects, and retainers for ongoing work.
+
+    footer.site-footer
+      p © #{new Date().getFullYear()} MyApp. All rights reserved.
